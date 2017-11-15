@@ -7,9 +7,9 @@ CodeEdit > [Visual Studio Code](https://code.visualstudio.com/)
 [## Install Yeoman and gulp](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-development-environment#install-yeoman-and-gulp)  
 npm install -g yo gulp 
 
-[## Install Yeoman SharePoint generator](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-development-environment#install-yeoman-sharepoint-generator)
+[## Install Yeoman SharePoint generator](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-development-environment#install-yeoman-sharepoint-generator)  
 npm install -g @microsoft/generator-sharepoint 
 
-Optional tools
+Optional tools  
 
-Next steps
+Next steps  
